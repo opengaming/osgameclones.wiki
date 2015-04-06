@@ -1,5 +1,28 @@
 Welcome to the osgameclones wiki!
 
-## References
+## Finding Games
+
+### Useful sites
+
+Github - active and new projects are being added
+Google Code - good resource but closing and existing projects will (hopefully) move before Jan 2015
+SourceForge - Massive resource, but some projects have migrated to Bitbucket and GitHub
+BitBucket - good resource
+
+### Useful Verbs
+
+When using Google to search for projects the following verbs are helpful;
+
+* remake
+* reimplementation
+* based on
+
+*** example Google Search: GitHub remake 
+
+or providing a further context
+
+*** example Google Search: GitHub arcade remake
+
+## Useful References
 
 [Games on GitHub](https://github.com/leereilly/games)
