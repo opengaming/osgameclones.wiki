@@ -26,3 +26,5 @@ or providing a further context
 ## Useful References
 
 [Games on GitHub](https://github.com/leereilly/games)
+[Wikipedia - List of open source video games](https://en.wikipedia.org/wiki/List_of_open-source_video_games)
+[Wikipedia - List of commercial video games with available source code](https://en.wikipedia.org/wiki/List_of_commercial_video_games_with_available_source_code)
