@@ -11,6 +11,10 @@
 
 * [Games on GitHub](https://github.com/leereilly/games)
 
+### Reddit
+
+* [Proprietary Games with Open Source Engines](https://www.reddit.com/r/linux_gaming/comments/1e9vks/proprietary_games_with_open_source_engines/)
+
 ### GOG
 
 * [Obtain source code for games (where possible)](http://www.gog.com/wishlist/site/obtain_source_code_for_games_where_possible)
