@@ -31,3 +31,4 @@ or providing a further context
 * [Free Game Dev - Complete open source games](http://freegamedev.net/wiki/Complete_open_source_games)
 * [Wikipedia - Source Ports](https://en.wikipedia.org/wiki/Source_port)
 * [OpenTube - Open Source Games List – Latest Roundup of 40 Games](http://open-tube.com/open-source-games-list-latest-roundup-of-40-games/)
+* [Wikipedia - List of game engine recreations](https://en.wikipedia.org/wiki/List_of_game_engine_recreations)
