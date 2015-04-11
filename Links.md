@@ -7,6 +7,10 @@
 * [Source Ports](https://en.wikipedia.org/wiki/Source_port)
 * [List of game engine recreations](https://en.wikipedia.org/wiki/List_of_game_engine_recreations)
 
+### Wikia
+
+* [Guide to FOSS games (free open source software)](http://how-to.wikia.com/wiki/Guide_to_FOSS_games_%28free_open_source_software%29)
+
 ### Git Hub
 
 * [Games on GitHub](https://github.com/leereilly/games)
