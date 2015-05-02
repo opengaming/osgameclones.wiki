@@ -18,6 +18,7 @@
 ### Reddit
 
 * [Proprietary Games with Open Source Engines](https://www.reddit.com/r/linux_gaming/comments/1e9vks/proprietary_games_with_open_source_engines/)
+* [Open Source Games](https://www.reddit.com/r/OpenSourceGames)
 
 ### GOG
 
