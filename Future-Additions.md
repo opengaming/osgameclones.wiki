@@ -1,6 +1,6 @@
 This is a page of possible future additions. Games which are in development or will be open sourced soon.
 
-* [Strike Commander](https://en.wikipedia.org/wiki/Strike_Commander)
+## [Strike Commander](https://en.wikipedia.org/wiki/Strike_Commander)
 
 1. [Tools to parse and render Origin Systems RealSpace engine assets](https://github.com/fabiensanglard/libRealSpace)
 
