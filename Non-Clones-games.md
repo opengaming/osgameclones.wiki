@@ -1,4 +1,4 @@
-Games that have no comparison, but are interesting enough and not worthy.
+Games that have no comparison, but are interesting enough and worthy.
 
 * [Colobot] (http://colobot.info/terranovateam/)
 * [Energy Tycoon](http://www.energietycoon.de/en/)
