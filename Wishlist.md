@@ -5,3 +5,4 @@ This is a placeholder for games that don't currently have a open source equivale
 * [Hyperblade](http://en.wikipedia.org/wiki/HyperBlade)
 * [Starlord](http://en.wikipedia.org/wiki/Starlord_%28video_game%29)
 * [Covert Action](http://en.wikipedia.org/wiki/Covert_Action)
+* [RoboCop 3D](http://www.mobygames.com/game/robocop-3_)
