@@ -1,6 +1,6 @@
 This is a placeholder for games that don't currently have a open source equivalent.
 
-## [Wonea (Gareth's)](https://github.com/wonea)
+### [Wonea (Gareth's)](https://github.com/wonea)###
 
 * [Hyperblade](http://en.wikipedia.org/wiki/HyperBlade)
 * [Starlord](http://en.wikipedia.org/wiki/Starlord_%28video_game%29)
