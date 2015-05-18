@@ -8,4 +8,4 @@ Tips:
 
 ##Take Note Of Spacing##
 
-![Notepad++ Spacing](http://imgur.com/dNHV18m)
+![Notepad++ Spacing](http://i.imgur.com/dNHV18m.png)
