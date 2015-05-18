@@ -4,7 +4,7 @@ Tips:
 
 ##Turn on all characters##
 
-![Notepad++ Turn On All Characters](http://imgur.com/UNZSv1d)
+![Notepad++ Turn On All Characters](http://imgur.com/UNZSv1d.png)
 
 ##Take Note Of Spacing##
 
