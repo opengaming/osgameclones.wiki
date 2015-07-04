@@ -6,7 +6,7 @@ Welcome to the osgameclones wiki!
 
 - [Github](https://github.com/) - active and new projects are being added
 - [Google Code](https://code.google.com/) - good resource but closing and existing projects will (hopefully) move before Jan 2015
-- [SourceForge](http://sourceforge.net/) - Massive resource, but some projects have migrated to Bitbucket and GitHub
+- [SourceForge](http://sourceforge.net/) - Massive resource, but some projects have migrated to Bitbucket and GitHub. As of 2015 has diminished in [stature & reputation](http://www.pcworld.com/article/2938017/why-big-open-source-projects-are-fleeing-sourceforges-free-software-hub.html).
 - [BitBucket](https://bitbucket.org/) - good resource
 
 ### Useful Verbs
