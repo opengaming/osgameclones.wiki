@@ -1,4 +1,4 @@
-For editing games.yaml [Notepad++](https://notepad-plus-plus.org/) is an ideal tool.
+For editing games.yaml [Notepad++](https://notepad-plus-plus.org/) is the ideal tool.
 
 ##Tips##
 
