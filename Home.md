@@ -1,3 +1,3 @@
 Welcome to the osgameclones wiki!
 
-Please select a section on the right.
+Please select a section on the right ==>
